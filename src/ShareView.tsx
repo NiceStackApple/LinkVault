@@ -687,7 +687,7 @@ export default function ShareView({
               Powered by <span className="font-bold text-white">LinkVault<span className="font-normal">Pro</span></span>
             </div>
             <a 
-              href="https://linkvaultpro.vercel.app" 
+              href="https://linkvaultpro.nictsr.my.id" 
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-300 hover:text-white transition-colors flex items-center gap-1"

@@ -29,7 +29,7 @@
       "destination": "/api/mcp"
     },
     {
-      "source": "/((?!api/|mcp|assets/|favicon\\.png|icon-.*\\.png|manifest\\.json|sw\\.js).*)",
+      "source": "/((?!api/|mcp|assets/|favicon\\.png|icon-.*\\.png|manifest\\.json|sw\\.js|robots\\.txt|sitemap\\.xml|googledcddafdc1880a360\\.html).*)",
       "destination": "/index.html"
     }
   ]
